@@ -1,0 +1,22 @@
+[project]
+name = "brainux"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ityeri", email = "ityeri9@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiodocker>=0.27.0",
+    "discord-self>=2.1.0.post1",
+    "dotenv>=0.9.9",
+    "reger>=0.1.3",
+]
+
+[project.scripts]
+brainux = "brainux:main"
+
+[build-system]
+requires = ["uv_build>=0.9.8,<0.10.0"]
+build-backend = "uv_build"
