@@ -1,3 +1,3 @@
-from brainux import main
+from brinux import main
 
 if __name__ == '__main__': main()

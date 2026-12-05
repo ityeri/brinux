@@ -1,5 +1,5 @@
 [project]
-name = "brainux"
+name = "brinux"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-brainux = "brainux:main"
+brinux = "brinux:main"
 
 [build-system]
 requires = ["uv_build>=0.9.8,<0.10.0"]

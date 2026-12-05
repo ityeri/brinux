@@ -18,7 +18,7 @@ _logger = logging.getLogger(__name__)
 
 
 @dataclass
-class BrainuxConfig:
+class BrinuxConfig:
     discord_token: str
     channel_id: int
     docker_base_url: str
@@ -31,9 +31,9 @@ async def control_character_converter(s: str) -> str:
     return s.encode('latin-1', 'backslashreplace').decode('unicode_escape')
 
 
-class BrainuxApp:
-    def __init__(self, config: BrainuxConfig):
-        self.config: BrainuxConfig = config
+class BrinuxApp:
+    def __init__(self, config: BrinuxConfig):
+        self.config: BrinuxConfig = config
         self.client = Client()
         self.docker_client: Docker | None = None
         self.container: DockerContainer | None = None
@@ -69,7 +69,7 @@ async def amain():
     load_dotenv()
     reger.setup_logging()
 
-    config = BrainuxConfig(
+    config = BrinuxConfig(
         discord_token=os.getenv('DISCORD_TOKEN'),
         channel_id=int(os.getenv('CHANNEL_ID')),
         docker_base_url=os.getenv('DOCKER_BASE_URL'),
@@ -78,7 +78,7 @@ async def amain():
         text_converter=control_character_converter
     )
 
-    app = BrainuxApp(config)
+    app = BrinuxApp(config)
     await app.init()
     await app.run()
 
@@ -86,8 +86,8 @@ async def amain():
 __all__ = [
     'main',
     'amain',
-    'BrainuxApp',
-    'BrainuxConfig',
+    'BrinuxApp',
+    'BrinuxConfig',
     'ShellPool',
     'ExecShell'
 ]
